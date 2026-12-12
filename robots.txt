@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bluebenchdigital.github.io/sitemap-index.xml
